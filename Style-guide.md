@@ -16,5 +16,3 @@ https://www.dtelepathy.com/blog/inspiration/22-fresh-single-page-website-for-you
 -Google Fonts (Hah, duh)
 -Fontsquirrel https://www.fontsquirrel.com/
 
-
-
