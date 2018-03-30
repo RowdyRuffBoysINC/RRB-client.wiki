@@ -1,6 +1,7 @@
 
 # SINGLE PAGE INSPIRATION 
-https://www.dtelepathy.com/blog/inspiration/22-fresh-single-page-website-for-your-inspiration  
+https://www.dtelepathy.com/blog/inspiration/22-fresh-single-page-website-for-your-inspiration
+https://www.awwwards.com/sites/brainhub  
 
 # COLOR SCHEME 
 - UIGradients - https://uigradients.com    
