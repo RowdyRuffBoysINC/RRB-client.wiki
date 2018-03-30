@@ -18,3 +18,17 @@ https://www.awwwards.com/sites/brainhub
 - Fontsquirrel https://www.fontsquirrel.com/  
 - https://designshack.net/articles/css/10-great-google-font-combinations-you-can-copy/
 
+* https://fonts.google.com/specimen/Berkshire+Swash
+* https://fonts.google.com/specimen/Playfair+Display+SC
+* https://fonts.google.com/specimen/Amiri
+* https://fonts.google.com/specimen/Ultra
+* https://fonts.google.com/specimen/Prata
+* https://fonts.google.com/specimen/Yeseva+One
+* https://fonts.google.com/specimen/IM+Fell+English
+* https://fonts.google.com/specimen/IM+Fell+English+SC
+* https://fonts.google.com/specimen/Averia+Serif+Libre
+* https://fonts.google.com/specimen/Megrim
+* https://fonts.google.com/specimen/Montserrat+Subrayada
+* https://fonts.google.com/specimen/Croissant+One
+* https://fonts.google.com/specimen/Kumar+One
+* https://fonts.google.com/specimen/Astloch
