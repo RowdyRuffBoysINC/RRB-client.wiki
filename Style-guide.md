@@ -16,4 +16,5 @@ https://www.awwwards.com/sites/brainhub
 # TYPOGRAPHY
 - Google Fonts (Hah, duh)  
 - Fontsquirrel https://www.fontsquirrel.com/  
+- https://designshack.net/articles/css/10-great-google-font-combinations-you-can-copy/
 
