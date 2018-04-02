@@ -1,0 +1,5 @@
+- [Code sandbox](https://github.com/CompuIves/codesandbox-client)
+- [Operational Transformation](http://operational-transformation.github.io/)
+- [Operational Transformation Wiki](https://en.m.wikipedia.org/wiki/Operational_transformation)
+- [Advanced vm/sandbox for Node.js](https://github.com/patriksimek/vm2)
+- [Older repo but maybe worth exploring](https://github.com/Operational-Transformation/ot.js)
